@@ -1,0 +1,12 @@
+======================================================================================================================
+FEDERATED HARD-LABEL EXTRACTION COMPARISON - SAME ATTACK BUDGET PER MODEL
+======================================================================================================================
+scenario             test_acc  duals  clusters  L1 recovered*  mean_bits*  sign candidates  signs CL>=95%  queries this run
+----------------------------------------------------------------------------------------------------------------------
+iid                  0.5008   15000  11721     255/256       24.29       255              3              5439624
+dirichlet            0.4364   15000  12133     255/256       24.31       255              2              5322252
+----------------------------------------------------------------------------------------------------------------------
+* L1 recovery and bits are post-hoc evaluation measures; they are not used by the attack.
+Use --fresh only for a new comparison.  A normal rerun resumes each model's own checkpoint.
+No centralized checkpoint or prior extraction directory was read for progress or overwritten.
+======================================================================================================================

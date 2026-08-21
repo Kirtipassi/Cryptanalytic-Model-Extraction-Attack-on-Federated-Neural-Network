@@ -1,0 +1,20 @@
+============================================================
+FINAL EXTRACTION SUMMARY - ALL 4 LAYERS
+Carlini et al. 2024 - Full GPU Experiment (Kaggle)
+============================================================
+Network        : [3072, 256, 256, 256, 64, 10]
+Total params   : 935,370
+Test accuracy  : 0.4986 (paper: ~0.52)
+Device         : cuda
+Oracle queries : 10,368,000
+Dual points    : 10,052 (target: 10,000)
+
+NOTE: Layers 2-4 use TRUE biases of earlier layers
+(white-box assist) since bias/scale recovery is not
+implemented. Layer 1 is a fully hard-label-only result.
+
+Layer 1: neurons=256/256 | good=256/256 | bits=6.4 | signs_high_cl=0/256
+Layer 2: neurons=0/256 | good=0/0 | bits=0.0 | signs_high_cl=0/0
+Layer 3: neurons=0/256 | good=0/0 | bits=0.0 | signs_high_cl=0/0
+Layer 4: neurons=0/64 | good=0/0 | bits=0.0 | signs_high_cl=0/0
+============================================================
